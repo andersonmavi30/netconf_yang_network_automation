@@ -178,3 +178,17 @@ Los 10 scripts están implementados y listos para ejecutarse contra dispositivos
 - Pipeline de validación CI/CD
 - Entorno de ejecución dockerizado
 - Pruebas unitarias con sesiones ncclient simuladas
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Automatización model-driven de Cisco IOS-XE con NETCONF, YANG, payloads XML, filtros y flujos con datastore candidate.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
