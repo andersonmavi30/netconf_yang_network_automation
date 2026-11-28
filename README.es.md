@@ -8,8 +8,6 @@
 ![Cisco IOS-XE](https://img.shields.io/badge/Platform-Cisco_IOS--XE-red)
 ![Infrastructure as Code](https://img.shields.io/badge/Approach-Infrastructure_as_Code-purple)
 
-Autor: Anderson Martinez Virviescas
-
 ---
 
 ## Descripción general
